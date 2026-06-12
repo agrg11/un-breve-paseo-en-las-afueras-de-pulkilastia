@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bc8e0rsabqkb5"
+path="res://.godot/imported/Dark Meta Knight (Kirby and the Amazing Mirror).mp3-1b96245c69a3603c4a6c682d79cbd408.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Dark Meta Knight (Kirby and the Amazing Mirror).mp3"
+dest_files=["res://.godot/imported/Dark Meta Knight (Kirby and the Amazing Mirror).mp3-1b96245c69a3603c4a6c682d79cbd408.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

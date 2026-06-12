@@ -1,0 +1,39 @@
+[gd_scene load_steps=2 format=3 uid="uid://du7q4y76uefx4"]
+
+[ext_resource type="PackedScene" uid="uid://h0l68a4qbecv" path="res://scenes/character_battle_selection.tscn" id="1_xttkt"]
+
+[node name="JRPGBattle" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Characters" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -120.0
+offset_bottom = -56.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="Ark" parent="Characters" instance=ExtResource("1_xttkt")]
+layout_mode = 2
+character_name = "Ark"
+progress_bar_speed = 5
+
+[node name="Noemi" parent="Characters" instance=ExtResource("1_xttkt")]
+layout_mode = 2
+character_name = "Noemi"
+progress_bar_speed = 10
+
+[node name="Alex" parent="Characters" instance=ExtResource("1_xttkt")]
+layout_mode = 2
+character_name = "Alex"
+progress_bar_speed = 20

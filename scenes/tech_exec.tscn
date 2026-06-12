@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://cvvs1r4fdmhia"]
+
+[ext_resource type="Texture2D" uid="uid://c1aalq1wlcub5" path="res://assets/textures/sprites/Sonic Chronicles - Hold Touch Normal.png" id="1_hq5y3"]
+[ext_resource type="Script" uid="uid://c5ukfe5iur1wc" path="res://scripts/battle/tech_exec.gd" id="1_sfu3b"]
+[ext_resource type="Texture2D" uid="uid://cdjiyjwe4oxxt" path="res://assets/textures/sprites/Sonic Chronicles - Hold Touch Held.png" id="2_sfu3b"]
+[ext_resource type="Texture2D" uid="uid://cgpm6ue1c8iod" path="res://assets/textures/sprites/Sonic Chronicles - Hold Touch Failed.png" id="3_21ff2"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_21ff2"]
+radius = 30.0
+
+[node name="TechExec" type="Node2D" node_paths=PackedStringArray("path", "path_follow", "touch_button", "touch_button_sprite")]
+script = ExtResource("1_sfu3b")
+path = NodePath("Path2D")
+path_follow = NodePath("Path2D/PathFollow2D")
+touch_button = NodePath("Path2D/PathFollow2D/TouchScreenButton")
+touch_button_sprite = NodePath("Path2D/PathFollow2D/TouchScreenButton/Sprite2D")
+touch_button_texture_nonpressed = ExtResource("1_hq5y3")
+touch_button_texture_pressed_inside = ExtResource("2_sfu3b")
+touch_button_texture_pressed_outside = ExtResource("3_21ff2")
+path_speed = 150.0
+
+[node name="Path2D" type="Path2D" parent="."]
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
+rotates = false
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="Path2D/PathFollow2D"]
+shape = SubResource("CircleShape2D_21ff2")
+
+[node name="Sprite2D" type="Sprite2D" parent="Path2D/PathFollow2D/TouchScreenButton"]
+texture = ExtResource("1_hq5y3")

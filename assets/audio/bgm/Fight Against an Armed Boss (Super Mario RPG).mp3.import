@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bb3o2jbaifsgn"
+path="res://.godot/imported/Fight Against an Armed Boss (Super Mario RPG).mp3-81fccc6189dbf28de9e3ccf78cacb55f.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Fight Against an Armed Boss (Super Mario RPG).mp3"
+dest_files=["res://.godot/imported/Fight Against an Armed Boss (Super Mario RPG).mp3-81fccc6189dbf28de9e3ccf78cacb55f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

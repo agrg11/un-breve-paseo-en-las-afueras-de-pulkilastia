@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://d3v5ipnegfu2e"
+path="res://.godot/imported/Moonstruck Blossom - Soul of Sectonia (Kirby Triple Deluxe).mp3-9e44b3562b8704b6c00a429092f61afe.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Moonstruck Blossom - Soul of Sectonia (Kirby Triple Deluxe).mp3"
+dest_files=["res://.godot/imported/Moonstruck Blossom - Soul of Sectonia (Kirby Triple Deluxe).mp3-9e44b3562b8704b6c00a429092f61afe.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

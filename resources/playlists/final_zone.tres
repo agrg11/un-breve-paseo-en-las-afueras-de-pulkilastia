@@ -1,0 +1,37 @@
+[gd_resource type="AudioStreamPlaylist" load_steps=16 format=3 uid="uid://chk3vm08j61yu"]
+
+[ext_resource type="AudioStream" uid="uid://crdcbt6eo6iq6" path="res://assets/audio/bgm/Battle! Champion Cynthia (Pokémon Diamond - Pearl).mp3" id="1_uusj7"]
+[ext_resource type="AudioStream" uid="uid://cp162smgexa4q" path="res://assets/audio/bgm/Battle! Champion Iris (Pokémon Black 2 - White 2).mp3" id="2_a1xoe"]
+[ext_resource type="AudioStream" uid="uid://dlcjab3j2nlm4" path="res://assets/audio/bgm/Pokey Means Business (Earthbound).mp3" id="3_wqyuu"]
+[ext_resource type="AudioStream" uid="uid://bjv0tiybnfr8g" path="res://assets/audio/bgm/The Ultimate Show (Super Paper Mario).mp3" id="4_xyfm4"]
+[ext_resource type="AudioStream" uid="uid://c3uwb2n7shcdd" path="res://assets/audio/bgm/Under My Control (C-R-O-W-N-E-D) (Kirby's Return to Dreamland).mp3" id="5_7u7qp"]
+[ext_resource type="AudioStream" uid="uid://dso7rvmcln8bk" path="res://assets/audio/bgm/Vs. Nightmare (Kirby's Adventure).mp3" id="6_2pwi5"]
+[ext_resource type="AudioStream" uid="uid://ctut5km8a8hq8" path="res://assets/audio/bgm/World Revolution - Last Battle (Chrono Trigger).mp3" id="7_1gf11"]
+[ext_resource type="AudioStream" uid="uid://mha8vml7f24v" path="res://assets/audio/bgm/Battle! Frontier Brain (Pokémon Emerald).mp3" id="8_q76a1"]
+[ext_resource type="AudioStream" uid="uid://chnio07rsluwe" path="res://assets/audio/bgm/Big Bad Baby Bowser (Super Mario World 2_ Yoshi's Island).mp3" id="9_x1mha"]
+[ext_resource type="AudioStream" uid="uid://c5cko6836wrjd" path="res://assets/audio/bgm/Cackletta's Soul (Mario & Luigi_ Superstar Saga).mp3" id="10_fgtjn"]
+[ext_resource type="AudioStream" uid="uid://bsfbevilyid6t" path="res://assets/audio/bgm/Dark Mind (Second Form) (Kirby and The Amazing Mirror).mp3" id="11_d0c0c"]
+[ext_resource type="AudioStream" uid="uid://c7kx574y5sv0m" path="res://assets/audio/bgm/Galacta Knight (Kirby Super Star Ultra).mp3" id="12_1d3d4"]
+[ext_resource type="AudioStream" uid="uid://dwvh2iohg3eee" path="res://assets/audio/bgm/In the Final (Mario & Luigi_ Bowser's Inside Story).mp3" id="13_6iwts"]
+[ext_resource type="AudioStream" uid="uid://b0ullmx0i20p1" path="res://assets/audio/bgm/Marx - Heart of Nova (Kirby Super Star).mp3" id="14_ijmj4"]
+[ext_resource type="AudioStream" uid="uid://d3v5ipnegfu2e" path="res://assets/audio/bgm/Moonstruck Blossom - Soul of Sectonia (Kirby Triple Deluxe).mp3" id="15_vlt67"]
+
+[resource]
+shuffle = true
+fade_time = 1.0
+stream_count = 15
+stream_0 = ExtResource("1_uusj7")
+stream_1 = ExtResource("2_a1xoe")
+stream_2 = ExtResource("8_q76a1")
+stream_3 = ExtResource("9_x1mha")
+stream_4 = ExtResource("10_fgtjn")
+stream_5 = ExtResource("11_d0c0c")
+stream_6 = ExtResource("12_1d3d4")
+stream_7 = ExtResource("13_6iwts")
+stream_8 = ExtResource("14_ijmj4")
+stream_9 = ExtResource("15_vlt67")
+stream_10 = ExtResource("3_wqyuu")
+stream_11 = ExtResource("4_xyfm4")
+stream_12 = ExtResource("5_7u7qp")
+stream_13 = ExtResource("6_2pwi5")
+stream_14 = ExtResource("7_1gf11")

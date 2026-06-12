@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c50le4rfn1uoh"
+path="res://.godot/imported/We Can't Lose! (Mario & Luigi_ Superstar Saga).mp3-c1019918c95e43a8893b855f143bfa21.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/We Can't Lose! (Mario & Luigi_ Superstar Saga).mp3"
+dest_files=["res://.godot/imported/We Can't Lose! (Mario & Luigi_ Superstar Saga).mp3-c1019918c95e43a8893b855f143bfa21.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

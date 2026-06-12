@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://iojhm0p7ijms"
+path="res://.godot/imported/Distorted Renegade (Battle! Giratina) (Pokémon Platinum).mp3-f632d6283ffac49f68daccead3d9f7b7.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Distorted Renegade (Battle! Giratina) (Pokémon Platinum).mp3"
+dest_files=["res://.godot/imported/Distorted Renegade (Battle! Giratina) (Pokémon Platinum).mp3-f632d6283ffac49f68daccead3d9f7b7.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

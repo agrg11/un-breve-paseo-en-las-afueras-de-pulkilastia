@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c5cko6836wrjd"
+path="res://.godot/imported/Cackletta's Soul (Mario & Luigi_ Superstar Saga).mp3-23d3f6d8ac1b291b62911d1e7232ad5a.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Cackletta's Soul (Mario & Luigi_ Superstar Saga).mp3"
+dest_files=["res://.godot/imported/Cackletta's Soul (Mario & Luigi_ Superstar Saga).mp3-23d3f6d8ac1b291b62911d1e7232ad5a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

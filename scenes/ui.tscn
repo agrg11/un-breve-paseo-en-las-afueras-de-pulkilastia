@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://cybfkvwll0d30"]
+
+[ext_resource type="Script" uid="uid://hlgkxvklskrh" path="res://addons/godot-logger/scripts/log_output.gd" id="1_nt7q6"]
+[ext_resource type="Script" uid="uid://dat3hvcowntax" path="res://scripts/ui.gd" id="1_x4jx1"]
+[ext_resource type="PackedScene" uid="uid://fbm8audo5cc5" path="res://scenes/joypad.tscn" id="3_yev5y"]
+
+[node name="UI" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_x4jx1")
+
+[node name="LogOutput" type="RichTextLabel" parent="."]
+layout_mode = 0
+offset_right = 438.0
+offset_bottom = 108.0
+bbcode_enabled = true
+scroll_active = false
+scroll_following = true
+scroll_following_visible_characters = true
+script = ExtResource("1_nt7q6")
+format_text = "[{hour}:{minute}:{second}][{level}] {text}"
+metadata/_custom_type_script = "uid://hlgkxvklskrh"
+
+[node name="Joypad" parent="." instance=ExtResource("3_yev5y")]
+visible = false
+layout_mode = 1

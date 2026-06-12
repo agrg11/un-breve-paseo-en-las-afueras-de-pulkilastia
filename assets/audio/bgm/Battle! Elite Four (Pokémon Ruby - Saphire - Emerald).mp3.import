@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bw1bhf1weqirr"
+path="res://.godot/imported/Battle! Elite Four (Pokémon Ruby - Saphire - Emerald).mp3-1e362b4da24616439e44f2b6b08fac86.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Battle! Elite Four (Pokémon Ruby - Saphire - Emerald).mp3"
+dest_files=["res://.godot/imported/Battle! Elite Four (Pokémon Ruby - Saphire - Emerald).mp3-1e362b4da24616439e44f2b6b08fac86.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

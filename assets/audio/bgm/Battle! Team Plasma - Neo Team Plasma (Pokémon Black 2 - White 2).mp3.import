@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cc5e0ci5wekgh"
+path="res://.godot/imported/Battle! Team Plasma - Neo Team Plasma (Pokémon Black 2 - White 2).mp3-b5110fd039ec21d2c1edd70f051b1b6f.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Battle! Team Plasma - Neo Team Plasma (Pokémon Black 2 - White 2).mp3"
+dest_files=["res://.godot/imported/Battle! Team Plasma - Neo Team Plasma (Pokémon Black 2 - White 2).mp3-b5110fd039ec21d2c1edd70f051b1b6f.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

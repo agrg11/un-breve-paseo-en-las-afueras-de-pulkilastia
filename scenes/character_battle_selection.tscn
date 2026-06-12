@@ -1,0 +1,60 @@
+[gd_scene load_steps=6 format=3 uid="uid://h0l68a4qbecv"]
+
+[ext_resource type="Texture2D" uid="uid://b6hkei14ma6cb" path="res://assets/textures/tilesets/Chrono Trigger - Textbox.png" id="1_j6pcc"]
+[ext_resource type="Script" uid="uid://bbexkrsdp6sms" path="res://scripts/battle/character_battle_selection.gd" id="2_lxojp"]
+[ext_resource type="Texture2D" uid="uid://hdvuwhqhhd30" path="res://assets/textures/tilesets/Chrono Trigger - Progress Bar Full.png" id="3_b6y4m"]
+[ext_resource type="Texture2D" uid="uid://cs20upkgv5qm0" path="res://assets/textures/tilesets/Chrono Trigger - Progress Bar Empty.png" id="3_pc5rh"]
+[ext_resource type="Texture2D" uid="uid://1um4bwabri1t" path="res://assets/textures/tilesets/Chrono Trigger - Progress Bar.png" id="3_qdyqc"]
+
+[node name="CharacterBattleSelection" type="NinePatchRect" node_paths=PackedStringArray("character_label", "button", "progress_bar")]
+custom_minimum_size = Vector2(96, 96)
+offset_right = 16.0
+offset_bottom = 32.0
+texture = ExtResource("1_j6pcc")
+patch_margin_left = 8
+patch_margin_top = 16
+patch_margin_right = 8
+patch_margin_bottom = 16
+script = ExtResource("2_lxojp")
+character_label = NodePath("Label")
+button = NodePath("Button")
+progress_bar = NodePath("TextureProgressBar")
+texture_progress_full = ExtResource("3_b6y4m")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -19.5
+offset_top = 8.0
+offset_right = 20.5
+offset_bottom = 26.0
+grow_horizontal = 2
+horizontal_alignment = 1
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.25
+step = 0.0
+value = 47.1
+nine_patch_stretch = true
+stretch_margin_left = 8
+stretch_margin_top = 8
+stretch_margin_right = 8
+stretch_margin_bottom = 8
+texture_under = ExtResource("1_j6pcc")
+texture_over = ExtResource("3_pc5rh")
+texture_progress = ExtResource("3_qdyqc")

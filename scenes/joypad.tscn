@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://fbm8audo5cc5"]
+
+[ext_resource type="Script" uid="uid://d38kmx0w2na3m" path="res://scripts/joypad.gd" id="1_8hxtp"]
+
+[node name="Joypad" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_8hxtp")
+
+[node name="Start" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 10.0
+offset_bottom = 10.0
+color = Color(1, 0, 0, 1)
+
+[node name="End" type="ColorRect" parent="."]
+layout_mode = 0
+offset_right = 10.0
+offset_bottom = 10.0
+color = Color(0, 0, 1, 1)
+
+[node name="Line" type="Line2D" parent="."]
+points = PackedVector2Array(0, 0, 0, 0)
+width = 5.0

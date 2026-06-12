@@ -1,0 +1,13 @@
+[gd_resource type="AudioStreamPlaylist" load_steps=4 format=3 uid="uid://23o743ryvnws"]
+
+[ext_resource type="AudioStream" uid="uid://cc5e0ci5wekgh" path="res://assets/audio/bgm/Battle! Team Plasma - Neo Team Plasma (Pokémon Black 2 - White 2).mp3" id="2_qi0av"]
+[ext_resource type="AudioStream" uid="uid://ykklyixa2bad" path="res://assets/audio/bgm/Boss Battle & Computer Virus (Kirby Super Star).mp3" id="3_myusf"]
+[ext_resource type="AudioStream" uid="uid://c7qxtr04f1ppm" path="res://assets/audio/bgm/Masked Dedede (Kirby Super Star Ultra).mp3" id="5_hovug"]
+
+[resource]
+shuffle = true
+fade_time = 1.0
+stream_count = 3
+stream_0 = ExtResource("2_qi0av")
+stream_1 = ExtResource("3_myusf")
+stream_2 = ExtResource("5_hovug")

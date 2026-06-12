@@ -1,0 +1,62 @@
+[gd_scene load_steps=10 format=3 uid="uid://bmuci47cubjj"]
+
+[ext_resource type="Script" uid="uid://s4knaf7btjgj" path="res://scripts/overworld_m7.gd" id="1_k1rpg"]
+[ext_resource type="AudioStream" uid="uid://11lnc7kdtiau" path="res://assets/audio/bgm/Terranigma_Overworld.mp3" id="2_7ruiv"]
+[ext_resource type="AudioStream" uid="uid://n243vyh4tisa" path="res://assets/audio/bgm/Terranigma_Underworld.mp3" id="3_47j0t"]
+[ext_resource type="PackedScene" uid="uid://ctp3her5tpp16" path="res://scenes/overworld.tscn" id="4_xkwap"]
+[ext_resource type="Script" uid="uid://dsjplptsuklmt" path="res://scripts/sprites_manager.gd" id="5_g5iub"]
+[ext_resource type="PackedScene" uid="uid://dmr0fcamx7t56" path="res://addons/virtual_joystick/virtual_joystick_scene.tscn" id="6_wq4fv"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_stk71"]
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_5y6go"]
+viewport_path = NodePath("2D Viewport")
+
+[sub_resource type="AudioStreamPlaylist" id="AudioStreamPlaylist_dn7i5"]
+shuffle = true
+fade_time = 1.0
+stream_count = 2
+stream_0 = ExtResource("2_7ruiv")
+stream_1 = ExtResource("3_47j0t")
+
+[node name="Overworld" type="Node3D"]
+script = ExtResource("1_k1rpg")
+
+[node name="2D Viewport" type="SubViewport" parent="."]
+size = Vector2i(4096, 2048)
+
+[node name="Overworld" parent="2D Viewport" instance=ExtResource("4_xkwap")]
+material = SubResource("ShaderMaterial_stk71")
+
+[node name="ViewportTexture" type="Sprite3D" parent="."]
+pixel_size = 0.0625
+axis = 1
+transparent = false
+texture_filter = 0
+texture = SubResource("ViewportTexture_5y6go")
+
+[node name="Sprites3D" type="Node3D" parent="."]
+script = ExtResource("5_g5iub")
+
+[node name="Player" type="Sprite3D" parent="Sprites3D"]
+pixel_size = 0.0625
+billboard = 1
+double_sided = false
+no_depth_test = true
+texture_filter = 0
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 25, 12.5)
+
+[node name="BGM Playlist" type="AudioStreamPlayer" parent="."]
+stream = SubResource("AudioStreamPlaylist_dn7i5")
+autoplay = true
+bus = &"BGM"
+
+[node name="Virtual Joystick" parent="." instance=ExtResource("6_wq4fv")]
+joystick_mode = 2
+visibility_mode = 2
+action_left = "left"
+action_right = "right"
+action_up = "up"
+action_down = "down"

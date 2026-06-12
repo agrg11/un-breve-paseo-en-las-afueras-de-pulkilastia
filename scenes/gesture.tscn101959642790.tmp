@@ -1,0 +1,16 @@
+[gd_scene load_steps=5 format=3 uid="uid://de42ywx4g1x4b"]
+
+[ext_resource type="Script" uid="uid://lgrwlmf1oagy" path="res://scripts/prueba/gesture.gd" id="1_814lr"]
+[ext_resource type="PackedScene" uid="uid://bs6keo6l4mam1" path="res://addons/gesture_recognizer/others/bottom_crear.tscn" id="3_e5twk"]
+[ext_resource type="PackedScene" uid="uid://dn3jomds7pxs" path="res://addons/gesture_recognizer/others/create.tscn" id="3_pxpqg"]
+[ext_resource type="PackedScene" uid="uid://cumbq2cnvkmnr" path="res://addons/gesture_recognizer/others/gesture.tscn" id="4_fs2yy"]
+
+[node name="Node2D" type="Node2D" node_paths=PackedStringArray("gesture")]
+script = ExtResource("1_814lr")
+gesture = NodePath("Gesture")
+
+[node name="BottomCrear" parent="." instance=ExtResource("3_e5twk")]
+
+[node name="Create" parent="." instance=ExtResource("3_pxpqg")]
+
+[node name="Gesture" parent="." instance=ExtResource("4_fs2yy")]

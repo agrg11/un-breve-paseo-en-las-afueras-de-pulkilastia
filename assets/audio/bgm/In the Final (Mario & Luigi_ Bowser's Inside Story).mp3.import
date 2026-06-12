@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dwvh2iohg3eee"
+path="res://.godot/imported/In the Final (Mario & Luigi_ Bowser's Inside Story).mp3-5e9639fb2aa2027548fe8f68d036fefe.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/In the Final (Mario & Luigi_ Bowser's Inside Story).mp3"
+dest_files=["res://.godot/imported/In the Final (Mario & Luigi_ Bowser's Inside Story).mp3-5e9639fb2aa2027548fe8f68d036fefe.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

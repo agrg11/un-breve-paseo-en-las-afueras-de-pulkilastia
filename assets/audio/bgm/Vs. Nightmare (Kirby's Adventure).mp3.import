@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dso7rvmcln8bk"
+path="res://.godot/imported/Vs. Nightmare (Kirby's Adventure).mp3-6076f3a6fbb731b6162d2f2f35b71581.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Vs. Nightmare (Kirby's Adventure).mp3"
+dest_files=["res://.godot/imported/Vs. Nightmare (Kirby's Adventure).mp3-6076f3a6fbb731b6162d2f2f35b71581.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

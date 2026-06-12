@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpe0k3kfj6i22"]
+
+[ext_resource type="Script" uid="uid://bj1y1tlw0m1vd" path="res://scripts/exit.gd" id="1_l0aq0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uyw7u"]
+
+[node name="Exit" type="Area2D"]
+input_pickable = false
+monitorable = false
+script = ExtResource("1_l0aq0")
+
+[node name="Area" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_uyw7u")

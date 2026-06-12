@@ -1,0 +1,23 @@
+[gd_resource type="AudioStreamPlaylist" load_steps=9 format=3 uid="uid://be06xhiodqbgt"]
+
+[ext_resource type="AudioStream" uid="uid://c1hnv5xckuxnt" path="res://assets/audio/bgm/Battle With Magus (Chrono Trigger).mp3" id="1_3x1td"]
+[ext_resource type="AudioStream" uid="uid://bw1bhf1weqirr" path="res://assets/audio/bgm/Battle! Elite Four (Pokémon Ruby - Saphire - Emerald).mp3" id="1_isga6"]
+[ext_resource type="AudioStream" uid="uid://bkfyvaftnwpv" path="res://assets/audio/bgm/Battle! Zinnia (Pokémon Omega Ruby - Alpha Sapphire).mp3" id="2_vk440"]
+[ext_resource type="AudioStream" uid="uid://b3dqbrsy088i5" path="res://assets/audio/bgm/Deoxys (Pokémon Fire Red - Leaf Green).mp3" id="3_3x1td"]
+[ext_resource type="AudioStream" uid="uid://iojhm0p7ijms" path="res://assets/audio/bgm/Distorted Renegade (Battle! Giratina) (Pokémon Platinum).mp3" id="4_673l5"]
+[ext_resource type="AudioStream" uid="uid://bc8e0rsabqkb5" path="res://assets/audio/bgm/Dark Meta Knight (Kirby and the Amazing Mirror).mp3" id="4_erexf"]
+[ext_resource type="AudioStream" uid="uid://dir5ybmtpb41j" path="res://assets/audio/bgm/Money Machine (vs. President Haltmann) (Kirby_ Planet Robobot).mp3" id="5_erexf"]
+[ext_resource type="AudioStream" uid="uid://cjv52an1n651u" path="res://assets/audio/bgm/Natural Killer Cyborg - Unfounded Revenge (MOTHER 3).mp3" id="6_gyqkk"]
+
+[resource]
+shuffle = true
+fade_time = 1.0
+stream_count = 8
+stream_0 = ExtResource("1_3x1td")
+stream_1 = ExtResource("1_isga6")
+stream_2 = ExtResource("2_vk440")
+stream_3 = ExtResource("4_erexf")
+stream_4 = ExtResource("3_3x1td")
+stream_5 = ExtResource("4_673l5")
+stream_6 = ExtResource("5_erexf")
+stream_7 = ExtResource("6_gyqkk")

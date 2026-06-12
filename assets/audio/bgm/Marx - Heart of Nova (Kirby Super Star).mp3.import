@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b0ullmx0i20p1"
+path="res://.godot/imported/Marx - Heart of Nova (Kirby Super Star).mp3-dd37c0944dc3789263dcf8bd329ac8d2.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Marx - Heart of Nova (Kirby Super Star).mp3"
+dest_files=["res://.godot/imported/Marx - Heart of Nova (Kirby Super Star).mp3-dd37c0944dc3789263dcf8bd329ac8d2.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

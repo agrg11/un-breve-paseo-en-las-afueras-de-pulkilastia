@@ -1,0 +1,15 @@
+[gd_resource type="AudioStreamPlaylist" load_steps=5 format=3 uid="uid://b6j1p5higpm6h"]
+
+[ext_resource type="AudioStream" uid="uid://br0uyx8bwdyw1" path="res://assets/audio/bgm/Battle! Trainer (Pokémon Red - Blue - Yellow).mp3" id="1_bry7i"]
+[ext_resource type="AudioStream" uid="uid://bb3o2jbaifsgn" path="res://assets/audio/bgm/Fight Against an Armed Boss (Super Mario RPG).mp3" id="2_q7opp"]
+[ext_resource type="AudioStream" uid="uid://vp8asksg1hdh" path="res://assets/audio/bgm/The Battle Begins (Breath of Fire).mp3" id="3_8iyhu"]
+[ext_resource type="AudioStream" uid="uid://c50le4rfn1uoh" path="res://assets/audio/bgm/We Can't Lose! (Mario & Luigi_ Superstar Saga).mp3" id="4_cyko3"]
+
+[resource]
+shuffle = true
+fade_time = 1.0
+stream_count = 4
+stream_0 = ExtResource("1_bry7i")
+stream_1 = ExtResource("2_q7opp")
+stream_2 = ExtResource("3_8iyhu")
+stream_3 = ExtResource("4_cyko3")

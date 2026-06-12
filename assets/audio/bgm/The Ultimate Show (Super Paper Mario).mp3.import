@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://bjv0tiybnfr8g"
+path="res://.godot/imported/The Ultimate Show (Super Paper Mario).mp3-72853e4a0c193e656d29396bb2bfb1fe.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/The Ultimate Show (Super Paper Mario).mp3"
+dest_files=["res://.godot/imported/The Ultimate Show (Super Paper Mario).mp3-72853e4a0c193e656d29396bb2bfb1fe.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

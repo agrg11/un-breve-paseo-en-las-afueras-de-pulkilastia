@@ -1,0 +1,127 @@
+[gd_scene load_steps=11 format=3 uid="uid://bw58lknf7a68s"]
+
+[ext_resource type="Script" uid="uid://dhlad0yttb5mj" path="res://scripts/pulkilastia.gd" id="1_37g7v"]
+[ext_resource type="PackedScene" uid="uid://bmuci47cubjj" path="res://scenes/overworld_m7.tscn" id="1_ryw3n"]
+[ext_resource type="Script" uid="uid://c5dfqs0pduodx" path="res://scripts/transition_controller.gd" id="7_stk71"]
+[ext_resource type="PackedScene" uid="uid://cybfkvwll0d30" path="res://scenes/ui.tscn" id="7_vsj33"]
+
+[sub_resource type="Animation" id="Animation_j7ukl"]
+resource_name = "Fade In"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fade:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_32xgv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fade:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_eduaj"]
+resource_name = "Fade Out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fade:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_rebh1"]
+resource_name = "Fast Fade Out"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fade:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_vsj33"]
+resource_name = "Fast Fade In"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Fade:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1o7l7"]
+_data = {
+&"Fade In": SubResource("Animation_j7ukl"),
+&"Fade Out": SubResource("Animation_eduaj"),
+&"Fast Fade In": SubResource("Animation_vsj33"),
+&"Fast Fade Out": SubResource("Animation_rebh1"),
+&"RESET": SubResource("Animation_32xgv")
+}
+
+[node name="Pulkilastia" type="Node" node_paths=PackedStringArray("gui", "transition_controller", "current_scene")]
+script = ExtResource("1_37g7v")
+gui = NodePath("GUI")
+transition_controller = NodePath("TransitionController")
+current_scene = NodePath("Overworld")
+
+[node name="Overworld" parent="." instance=ExtResource("1_ryw3n")]
+
+[node name="GUI" parent="." instance=ExtResource("7_vsj33")]
+z_index = 9
+
+[node name="TransitionController" type="Control" parent="." node_paths=PackedStringArray("background", "animation_player")]
+z_index = 10
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_stk71")
+background = NodePath("Fade")
+animation_player = NodePath("AnimationPlayer")
+
+[node name="Fade" type="ColorRect" parent="TransitionController"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="TransitionController"]
+libraries = {
+&"": SubResource("AnimationLibrary_1o7l7")
+}

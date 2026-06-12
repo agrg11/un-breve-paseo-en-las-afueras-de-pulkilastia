@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c3uwb2n7shcdd"
+path="res://.godot/imported/Under My Control (C-R-O-W-N-E-D) (Kirby's Return to Dreamland).mp3-aea953aeaef35c9bf790fa787a31fadb.mp3str"
+
+[deps]
+
+source_file="res://assets/audio/bgm/Under My Control (C-R-O-W-N-E-D) (Kirby's Return to Dreamland).mp3"
+dest_files=["res://.godot/imported/Under My Control (C-R-O-W-N-E-D) (Kirby's Return to Dreamland).mp3-aea953aeaef35c9bf790fa787a31fadb.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

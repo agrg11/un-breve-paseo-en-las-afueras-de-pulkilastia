@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://ctp3her5tpp16"]
+
+[ext_resource type="PackedScene" uid="uid://2tk8h8msv6mr" path="res://scenes/overworld_tilemap.tscn" id="1_m1b5j"]
+[ext_resource type="Script" uid="uid://b6uhmiqqvjp28" path="res://scripts/overworld.gd" id="1_u2ss0"]
+[ext_resource type="PackedScene" uid="uid://6uso4jlu12qk" path="res://scenes/player.tscn" id="2_16ktt"]
+
+[node name="Overworld" type="Node2D"]
+script = ExtResource("1_u2ss0")
+
+[node name="Map" parent="." instance=ExtResource("1_m1b5j")]
+
+[node name="Player" parent="." instance=ExtResource("2_16ktt")]
+visible = false
+
+[connection signal="finished_moving" from="Player" to="." method="_on_player_finished_moving"]

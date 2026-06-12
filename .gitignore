@@ -1,0 +1,20 @@
+# Godot 4+ specific ignores
+.godot/
+
+# No subir nada de la carpeta android
+/android/
+
+# No subir los addons que he instalado en mi proyecto
+/addons/
+
+# No subir ninguna keystore
+*.keystore
+
+# No subir APKs ni App Bundles
+*.apk
+*.apk.idsig
+*.aab
+*.aab.idsig
+
+# No subir archivos de depuración como logs
+*.log
